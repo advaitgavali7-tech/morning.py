@@ -1,0 +1,13 @@
+print("My Daily Routine")
+
+print("I wake up at 7:00 AM.")
+print("I do some stretching exercises.")
+print("I take a shower.")
+print("I have breakfast.")
+print("I play with my little brother.")
+print("After that I hop on my Xbox.")
+print("I play for about 2 hours.")
+print("Then I have lunch.")
+print("In the afternoon, I do some household chores.")
+print("I have dinner with my family.")
+print("Before going to bed, I read a book for 30 minutes.")
